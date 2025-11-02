@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">JetpackGiris</string>
+
+    <array name="app_nav">
+        <item name="home">Home</item>
+        <item name="favourites">Favourites</item>
+        <item name="cart">Cart</item>
+    </array>
+</resources>
